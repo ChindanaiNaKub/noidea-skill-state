@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.skill-state/
+*.log
+.DS_Store
+.env
+.env.*
+skill-state/trace-curve.json
+skill-state/trace.jsonl

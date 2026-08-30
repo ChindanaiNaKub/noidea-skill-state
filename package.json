@@ -1,0 +1,26 @@
+{
+  "name": "noidea-skill-state",
+  "version": "0.1.0",
+  "description": "SKILL.state whiteboard runtime for daily agentic coding — O(1) prompt, O(T) tokens. Implementation of Badhe et al. arXiv:2608.26263 (CC BY 4.0)",
+  "type": "module",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/YOUR_USERNAME/noidea"
+  },
+  "keywords": ["skill-state", "agentic-coding", "llm-agents", "opencode", "claude-code"],
+  "scripts": {
+    "demo": "bun run skill-state/src/bench/warehouse.ts",
+    "demo:noise": "bun run skill-state/src/bench/noise.ts",
+    "demo:bench": "bun run skill-state/src/bench/curve.ts",
+    "skill:example": "bun run skill-state/src/examples/coding-trace.ts",
+    "test": "bun test"
+  },
+  "dependencies": {
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.0",
+    "@types/bun": "latest"
+  }
+}
