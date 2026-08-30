@@ -122,6 +122,6 @@ From paper §7: don't use when (1) no fixed schema can be defined, (2) an observ
 
 ```bash
 git init && git add . && git commit -m "feat: SKILL.state whiteboard runtime"
-gh repo create YOUR_USERNAME/noidea --public --source=. --push
-# or: git remote add origin https://github.com/YOUR_USERNAME/noidea.git && git push -u origin main
+gh repo create ChindanaiNaKub/noidea-skill-state --public --source=. --push
+# or: git remote add origin https://github.com/ChindanaiNaKub/noidea-skill-state.git && git push -u origin main
 ```
